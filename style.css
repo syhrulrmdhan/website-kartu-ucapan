@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    background: radial-gradient(circle, #ffdee9 0%, #b5fffc 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Fredoka One', cursive; /* Font Lucu */
+    text-align: center;
+}
+
+#card {
+    background: white;
+    padding: 3rem;
+    border-radius: 50px; /* Lebih membulat agar terlihat cute */
+    box-shadow: 0 15px 35px rgba(255, 105, 180, 0.3);
+    width: 85%;
+    max-width: 400px;
+    border: 8px solid #ff9a9e; /* Border tebal warna pink */
+    background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), 
+                url('kita 2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1 { 
+    font-family: 'Dancing Script', cursive; 
+    color: #ff6b6b; 
+    font-size: 2.5rem; 
+    margin-bottom: 10px;
+}
+
+#message {
+    font-size: 1.2rem;
+    color: #5f27cd;
+    line-height: 1.6;
+    min-height: 100px;
+}
+
+.cake { font-size: 4rem; margin-bottom: 10px; }
+
+button {
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: #ff9a9e;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px #d6a2e8;
+}
+
+button:active { transform: translateY(5px); box-shadow: none; }
+
+.balloons { 
+    position: absolute; top: 10%; font-size: 2rem; 
+    animation: float 3s ease-in-out infinite; 
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}@media (max-width: 768px) {
+    #card {
+        padding: 2rem;
+        width: 90%;
+    }
+    h1 { font-size: 2rem; }
+    #message { font-size: 1rem; }
+}
+
+@media (max-width: 480px) {
+    #card {
+        padding: 1.5rem;
+        border-radius: 30px;
+        border: 5px solid #ff9a9e;
+    }
+    h1 { font-size: 1.5rem; }
+    .cake { font-size: 3rem; }
+    button {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+    .balloons { font-size: 1.5rem; }
+}
